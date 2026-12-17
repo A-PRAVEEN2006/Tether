@@ -1,0 +1,28 @@
+# Rust & Tauri build artifacts
+target/
+launcher/src-tauri/target/
+launcher/src-tauri/gen/
+launcher/dist/
+launcher/node_modules/
+
+# Guest agent build intermediates
+guest-agent/build/classes/
+guest-agent/build/*.dex
+
+# Large VM images, disks, APKs, and runtime logs
+data/images/
+data/profiles/*/android.qcow2
+data/profiles/*/serial.log
+*.iso
+*.qcow2
+*.img
+*.apk
+*.xapk
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

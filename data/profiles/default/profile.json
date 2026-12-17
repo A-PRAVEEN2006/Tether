@@ -1,0 +1,15 @@
+{
+  "name": "default",
+  "cpus": 4,
+  "memory_mb": 4096,
+  "disk_image": "data/profiles/default/android.qcow2",
+  "iso_image": "data/images/Bliss-v14.10.3-x86_64-OFFICIAL-foss-20241012.iso",
+  "kernel": "data/images/bliss-v14.10.3/kernel",
+  "initrd": "data/images/bliss-v14.10.3/initrd.img",
+  "kernel_cmdline": "root=/dev/ram0 androidboot.selinux=permissive androidboot.console=ttyS0 androidboot.enable_console=1 SRC= DATA= SETUPWIZARD=0 nomodeset HWACCEL=0 console=ttyS0,115200",
+  "adb_port": 15555,
+  "qmp_port": 4444,
+  "gpu_mode": "virgl",
+  "headless": true,
+  "fps_limit": 60
+}
